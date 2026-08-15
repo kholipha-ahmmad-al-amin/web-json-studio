@@ -1,0 +1,7 @@
+{
+  "name": "web-json-studio",
+  "title": "Web Json Studio",
+  "kind": "web",
+  "index": 157,
+  "description": "A functional browser based web json studio project with interactive inputs and visible calculated results."
+}
